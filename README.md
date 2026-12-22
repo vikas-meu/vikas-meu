@@ -47,21 +47,53 @@ I build robots end to end — mechanical design, electronics, firmware and the v
 
 ## 🌼 Projects
 
-| Project | What it does | |
-|:--|:--|:-:|
-| **Autonomous Serving Robot** | ROS2 robot that navigates and delivers tea/food on its own | [Watch ↗](https://www.linkedin.com/posts/vikas0singh0thakur_ros-gimp-robotics-activity-7438621369568997376-UyaB) |
-| **Zero-Sensor Swarm Robot** | Swarm robots driven purely by computer vision — no onboard sensors | [Watch ↗](https://www.linkedin.com/posts/vikas0singh0thakur_autonomy-hardware-software-activity-7432127289401909248-QKBH) |
-| **Humanoid Robot** | Humanoid platform with autonomous and teleoperated modes | [Watch ↗](https://drive.google.com/file/d/1Fy3eq-QOydY7smjIZB_JT05vAy36Qsti/view) |
-| **Zero-Chemical Weeding Cart** | Delta robot + laser that finds weeds with CV and removes them, no herbicide | [Watch ↗](https://drive.google.com/file/d/1VnigAlZAY25CuYimI96LOyr4zKmdhgkC/view) |
-| **Bomb-Disposal Humanoid** | Teleoperated humanoid with motion-mimic control and VR | [Watch ↗](https://www.linkedin.com/posts/vikas0singh0thakur_hello-everyone-excited-to-show-you-my-fully-activity-7196610413092859906-GUuu) |
-| **Intelligent Robotic Manipulator** | Teachable autonomous robot arm for industrial tasks | [Watch ↗](https://drive.google.com/file/d/1QZMDb6zZF3rDuHIotun1QHWHqfYTb0Wj/view) |
+### 🌱 Agriculture robots
 
-| **Autonomous Chemical Sprayer** | Field robot for precise, autonomous pesticide spraying | [Watch ↗](https://drive.google.com/file/d/1VnigAlZAY25CuYimI96LOyr4zKmdhgkC/view) |
-| **Motion-Mimicking Robot Arm** | High-precision arm for teleoperating hazardous tasks | [View ↗](https://drive.google.com/drive/folders/1xYVOC6hvaQ8Omx3O-0hLnjw7k_tb_h8J) |
-| **Pick & Place Robotic Car** | Vision-guided robotic vehicle, showcased at IIT Bombay | [View ↗](https://drive.google.com/drive/folders/1YiYaS-OCfdbzMyCkLiCRTTD71vNIDVNX) |
-| **Underwater Robotic Fish** | Sensor-equipped robotic fish for aquatic data collection | [View ↗](https://drive.google.com/drive/folders/1GKtiXttmslPjxX4zuQis-kj_OdWOeIo-) |
-| **Bladeless-Propulsion Submarine** | Eco-friendly underwater robot for water-quality sampling | [Watch ↗](https://drive.google.com/file/d/1eySbv-qaXEwxN_jIlMGxzyafh50tN3gb/view) |
-| **Plant Health Monitor** | IoT plant monitor that reacts with expressive feedback | [View ↗](https://drive.google.com/drive/folders/1h_rmrVR2aa_9GAnVGp8nrwNlkSc8hTxr) |
+| Project | What it does | Built with | |
+|:--|:--|:--|:-:|
+| **AgriBot — Zero-Herbicide Weeding Robot** | Autonomous cart that tells crops from weeds with computer vision, then a delta arm with a laser destroys each weed. No chemicals. National Startup Awards 6.0 entry | Raspberry Pi · CV · Delta robot · Laser | [Watch ↗](https://drive.google.com/file/d/1VnigAlZAY25CuYimI96LOyr4zKmdhgkC/view) |
+| **Fruity-Q — Dual-Arm Harvesting Robot** | Stereo cameras build a 3D point cloud, find ripe fruit by X-Y-Z, and two arms pick in parallel. Drives itself along crop rows with SLAM. Navonmesh '26 (Qualcomm) entry | Arduino UNO Q · Stereo vision · SLAM | — |
+| **Precision Crop-Disease Sprayer** | Detects plant disease with CV, picks the matching chemical and sprays only the infected plant | Raspberry Pi · CV · ML | [Watch ↗](https://drive.google.com/file/d/1VnigAlZAY25CuYimI96LOyr4zKmdhgkC/view) |
+
+### 🤖 Humanoids, arms & VR teleoperation
+
+| Project | What it does | Built with | |
+|:--|:--|:--|:-:|
+| **DAISY — Dual-Arm Humanoid** | Humanoid upper body with ST3215 servos, linear actuators and grippers. MediaPipe teleoperation, ArUco-based IK, gesture + voice autonomous mode. Full URDF for ROS2, Gazebo and Isaac Sim | ESP32 · MediaPipe · ROS2 · Isaac Sim · Fusion 360 | [Watch ↗](https://drive.google.com/file/d/1Fy3eq-QOydY7smjIZB_JT05vAy36Qsti/view) · [Code ↗](https://github.com/vikas-meu/DAISY_Robot_URDF) |
+| **Avared 1.0 — Bomb-Disposal Avatar Robot** | Teleoperated robot for hazardous areas that copies the operator's movements in real time, with VR and a live camera feed | Raspberry Pi · VR · Teleoperation | [Watch ↗](https://www.linkedin.com/posts/vikas0singh0thakur_hello-everyone-excited-to-show-you-my-fully-activity-7196610413092859906-GUuu) |
+| **Daisy Blocks — VR-to-Robot Control (paper)** | Unity VR scene drives 20 ST3215 servos over TCP with a sub-5 ms loop; linear actuators home themselves by sensing current stall | Unity · Python · TCP | [Code ↗](https://github.com/vikas-meu/Daisy_Blocks_final) |
+| **VR Robot Arm with Gradient-Descent IK** | Arm follows a target moved in VR; IK solved by gradient descent in Unity, servos driven by Arduino, gripper on the VR trigger | Unity · C# · Arduino | [Code ↗](https://github.com/vikas-meu/Gradient_decent_Ik_VR) |
+| **CHAPPIE — Teachable Robotic Manipulator** | Show it a motion once and it repeats it — automation with no programming. Pneumatic gripper | Pneumatics · Embedded | [Watch ↗](https://drive.google.com/file/d/1QZMDb6zZF3rDuHIotun1QHWHqfYTb0Wj/view) |
+| **Motion-Mimicking Robot Arm** | High-precision arm that copies the operator, for hazardous tasks | Teleoperation | [View ↗](https://drive.google.com/drive/folders/1xYVOC6hvaQ8Omx3O-0hLnjw7k_tb_h8J) |
+
+### 🧭 Autonomous navigation & vision
+
+| Project | What it does | Built with | |
+|:--|:--|:--|:-:|
+| **Autonomous ROS2 Serving Robot** | Maps the room with SLAM and delivers tea/food to any spot with Nav2 — no GPS, no external tracking | ROS2 · SLAM · Nav2 · ros2_control | [Watch ↗](https://www.linkedin.com/posts/vikas0singh0thakur_ros-gimp-robotics-activity-7438621369568997376-UyaB) · [Short ↗](https://youtube.com/shorts/BVMVQXMpQbk) |
+| **Omni-Wheel Robot driven by Meta Quest** | Kiwi-drive robot steered live from Quest thumbsticks over WebSocket; rebuilt on ROS2 Jazzy with LiDAR, SLAM, Nav2 (MPPI) and Gazebo | Unity · OpenXR · ESP32 · ROS2 | [Code ↗](https://github.com/vikas-meu/VR_controlled_Omni_wheel) · [ROS2 ↗](https://github.com/vikas-meu/Omni_robot_wheely_ubuntu_22) |
+| **Zero-Sensor Autonomous Robot** | Follows any drawn path with no onboard sensors — an overhead camera tracks its ArUco marker and steers it over WiFi | ESP32 · OpenCV · ArUco | [Code ↗](https://github.com/vikas-meu/autonomy_zero_sens) |
+| **Vision-Only Swarm Robots** | One camera coordinates three ESP32 robots on colour-coded paths; each stops if its marker is lost | OpenCV · ArUco · ESP32 | [Watch ↗](https://www.linkedin.com/posts/vikas0singh0thakur_autonomy-hardware-software-activity-7432127289401909248-QKBH) |
+| **Physical AI Football Robots** | Two robots play football: ArUco tracking + Edge Impulse ball detection, possession and goal logic, web dashboard with e-stop | Arduino UNO Q · Edge Impulse · OpenCV | [Code ↗](https://github.com/vikas-meu/physical_ai_challenge_robu) |
+| **Voice-Command Navigation (ROS2)** | Offline voice commands turned into Nav2 navigation goals | ROS2 · Arduino Nano | [Code ↗](https://github.com/vikas-meu/voice_recognition_pkg) |
+
+### 💡 AI devices & home robots
+
+| Project | What it does | Built with | |
+|:--|:--|:--|:-:|
+| **Clawd Handy — Pocket AI Companion** | ESP32-S3 camera gadget + Android app: talk to it, it answers with the Claude API, sees through its camera, runs an on-board person detector, and chats with other boards over ESP-NOW. Fan-made, open source | ESP32-S3 · LLM API · ESP-NOW | [Code ↗](https://github.com/vikas-meu/Clawd_Handy) |
+| **OpenClaw CNC — AI Whiteboard Plotter** | Message it on Telegram ("Write HAPPY BIRTHDAY MOM") and an AI agent plans the drawing; the STM32 side draws it with a marker | Arduino UNO Q · Gemini · Flask · STM32 | [Code ↗](https://github.com/vikas-meu/CNC_who_knows_it_all) |
+| **DigiHome — Desk Robot & Smart-Home Hub** | Animatronic desk robot that controls lights and fans, streams its camera, watches for motion and dispenses items — via a Flutter app or Telegram | ESP32 · Arduino · Flutter · IoT | [App ↗](https://github.com/vikas-meu/digi-home-app) · [HW ↗](https://github.com/vikas-meu/digi-home-hw) |
+| **Plant Health Monitor** | IoT plant monitor that reacts with expressive feedback | IoT · Sensors | [View ↗](https://drive.google.com/drive/folders/1h_rmrVR2aa_9GAnVGp8nrwNlkSc8hTxr) |
+
+### 🌊 Earlier builds
+
+| Project | What it does | Built with | |
+|:--|:--|:--|:-:|
+| **Pick & Place Robotic Car** | Vision-guided robotic vehicle, showcased at IIT Bombay | CV · Embedded | [View ↗](https://drive.google.com/drive/folders/1YiYaS-OCfdbzMyCkLiCRTTD71vNIDVNX) |
+| **Underwater Robotic Fish** | Sensor-equipped robotic fish for aquatic data collection | Embedded · Sensors | [View ↗](https://drive.google.com/drive/folders/1GKtiXttmslPjxX4zuQis-kj_OdWOeIo-) |
+| **Bladeless-Propulsion Submarine** | Eco-friendly underwater robot for water-quality sampling | Embedded · Sensors | [Watch ↗](https://drive.google.com/file/d/1eySbv-qaXEwxN_jIlMGxzyafh50tN3gb/view) |
+
 
 <br>
 
